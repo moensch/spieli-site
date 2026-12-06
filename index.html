@@ -3,14 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spieli: Calm Toddler Games</title>
-<meta name="description" content="Calm little games for toddlers. No ads, no scores, no noise.">
+<title>Spieli: Calm Toddler Games. No Ads, No Scores, No Noise</title>
+<meta name="description" content="Calm, ad-free iPhone and iPad games for toddlers: animal puzzle, bubbles, memory, color mixing, sorting. No in-app purchases, no scores, works offline, no data collected.">
+<link rel="canonical" href="https://spieli.moens.ch/">
+<meta name="apple-itunes-app" content="app-id=6839049999">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spieli">
 <meta property="og:title" content="Spieli: Calm Toddler Games">
-<meta property="og:description" content="Calm little games for toddlers. No ads, no scores, no noise.">
+<meta property="og:description" content="Calm, ad-free games for toddlers. No ads, no scores, no noise. Made by a dad.">
 <meta property="og:url" content="https://spieli.moens.ch/">
 <meta property="og:image" content="https://spieli.moens.ch/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Spieli app icon: four soft colored tiles with a circle, star, triangle and heart">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Spieli",
+      "alternateName": "Spieli: Calm Toddler Games",
+      "url": "https://spieli.moens.ch/",
+      "image": "https://spieli.moens.ch/icon.png",
+      "description": "A small collection of calm games for toddlers who are still learning to use their hands: animal puzzle, bubbles, memory, color mixing and color sorting. No ads, no in-app purchases, no scores, no data collected.",
+      "operatingSystem": "iOS 17 or later, iPadOS 17 or later",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Kids",
+      "inLanguage": ["en", "de", "gsw"],
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "audience": { "@type": "PeopleAudience", "suggestedMinAge": 1, "suggestedMaxAge": 5 },
+      "author": { "@type": "Person", "name": "Samuel Suter", "url": "https://moens.ch/" },
+      "privacyPolicy": "https://spieli.moens.ch/privacy/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Does Spieli have ads or in-app purchases?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. It's free, with no ads, no in-app purchases, no subscriptions and no links out of the app." } },
+        { "@type": "Question", "name": "Is it good for a 1 or 2 year old?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, it was made for my 2-year-old. Everything is big and forgiving, and the settings make each game easier or harder." } },
+        { "@type": "Question", "name": "Why no scores, stars or levels?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Rewards, timers and streaks are made to keep children playing. Spieli is a quiet thing to do for a while, then put away." } },
+        { "@type": "Question", "name": "Does it work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Spieli never uses the internet and collects no data at all." } }
+      ]
+    }
+  ]
+}
+</script>
 <style>
   :root { --paper: #FFF8EC; --ink: #3B3A4A; --muted: #6E6C7E;
           --berry: #E8716D; --apricot: #F4A259; --sun: #E0B43A; --leaf: #74BF8C; --sky: #62AEDF; --plum: #9D8BDB; }
@@ -20,15 +65,18 @@
   main { max-width: 620px; margin: 0 auto; }
   .icon { width: 112px; height: 112px; border-radius: 26px; display: block; margin-bottom: 20px;
           box-shadow: 0 6px 0 rgba(59,58,74,.12); }
-  h1 { font-size: 44px; line-height: 1.1; margin: 0 0 6px; letter-spacing: -0.5px; }
-  h1 span:nth-child(6n+1) { color: var(--berry); } h1 span:nth-child(6n+2) { color: var(--apricot); }
-  h1 span:nth-child(6n+3) { color: var(--sun); }   h1 span:nth-child(6n+4) { color: var(--leaf); }
-  h1 span:nth-child(6n+5) { color: var(--sky); }   h1 span:nth-child(6n+6) { color: var(--plum); }
-  .tagline { font-size: 21px; color: var(--muted); margin: 0 0 32px; }
+  h1 { margin: 0 0 32px; font-weight: 700; }
+  h1 .name { display: block; font-size: 44px; line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 6px; }
+  h1 .name span:nth-child(6n+1) { color: var(--berry); } h1 .name span:nth-child(6n+2) { color: var(--apricot); }
+  h1 .name span:nth-child(6n+3) { color: var(--sun); }   h1 .name span:nth-child(6n+4) { color: var(--leaf); }
+  h1 .name span:nth-child(6n+5) { color: var(--sky); }   h1 .name span:nth-child(6n+6) { color: var(--plum); }
+  h1 .tagline { display: block; font-size: 21px; line-height: 1.4; font-weight: 400; color: var(--muted); }
   ul.games { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 10px; }
   ul.games li { background: #fff; border-radius: 16px; padding: 12px 16px; }
   ul.promises { padding-left: 1.2em; margin: 0 0 32px; }
   h2 { font-size: 22px; margin: 0 0 8px; }
+  section { margin-bottom: 32px; }
+  dl { margin: 0; } dt { font-weight: 600; margin-top: 14px; } dd { margin: 2px 0 0; }
   .soon { display: inline-block; background: var(--ink); color: var(--paper); border-radius: 14px;
           padding: 10px 18px; font-weight: 600; margin-bottom: 40px; }
   footer { border-top: 1px solid rgba(59,58,74,.15); padding-top: 20px; font-size: 15px; color: var(--muted); }
@@ -37,15 +85,16 @@
 </head>
 <body>
 <main>
-  <img class="icon" src="icon.png" alt="">
-  <h1 aria-label="Spieli"><span>S</span><span>p</span><span>i</span><span>e</span><span>l</span><span>i</span></h1>
-  <p class="tagline">Calm little games for toddlers. No ads, no scores, no noise.</p>
+  <img class="icon" src="icon.png" width="112" height="112"
+       alt="Spieli app icon: four soft colored tiles with a circle, star, triangle and heart">
+  <h1><span class="name"><span>S</span><span>p</span><span>i</span><span>e</span><span>l</span><span>i</span></span>
+      <span class="tagline">Calm games for toddlers. No ads, no scores, no noise.</span></h1>
 
   <p>I made Spieli for my two little ones, because most kids' apps felt like slot machines.
-     It's a handful of simple, quiet games for little hands that are still learning:</p>
+     It's a handful of simple, quiet games for toddlers (about 1 to 3 years) whose hands are still learning:</p>
 
   <ul class="games">
-    <li>🐢 <strong>Animal puzzle</strong>: drag big animals into their shapes</li>
+    <li>🐢 <strong>Animal puzzle</strong>: drag big animals, shapes or letters into their outlines</li>
     <li>🫧 <strong>Bubbles</strong>: pop soft bubbles as they float up</li>
     <li>🙈 <strong>Memory</strong>: find the matching pairs</li>
     <li>🎨 <strong>Color mixing</strong>: red and yellow make orange</li>
@@ -53,22 +102,42 @@
   </ul>
 
   <ul class="promises">
-    <li>Huge tap targets, forgiving touch. Palms and sloppy taps are fine.</li>
-    <li>Soft colors, gentle animations, quiet sounds.</li>
-    <li>No scores, stars, levels, timers or streaks.</li>
-    <li>Nothing gets harder on its own. You decide when your child is ready.</li>
-    <li>No ads, no purchases, no accounts, no internet, no data collected.</li>
+    <li><strong>No ads, no in-app purchases</strong>, no accounts, no links out of the app.</li>
+    <li><strong>No scores, stars, levels, timers or streaks.</strong> It's fine to stop any time.</li>
+    <li><strong>Calm and low-stimulation</strong>: soft colors, gentle animations, quiet sounds. No flashing, no fanfares.</li>
+    <li><strong>Huge tap targets, forgiving touch.</strong> Palms, two fingers and sloppy taps are fine.</li>
+    <li><strong>Nothing gets harder on its own.</strong> You decide when your child is ready.</li>
+    <li><strong>Works offline</strong>, on a plane or in the car. No internet, no data collected. Ever.</li>
+    <li>In English, German and Swiss German.</li>
   </ul>
 
-  <h2>For grown-ups</h2>
-  <p>A small ⚙️ on the start screen opens the settings: sound, vibration, and a few gentle knobs per
-     game, so Spieli can grow with your child. More memory cards, more colors to sort, more or faster
-     bubbles, whenever they're ready.</p>
-  <p>Spieli will never adjust the difficulty by itself, and won't ask for your child's age to guess.
-     You know what works for them and what would frustrate them, so the grown-up decides.</p>
-  <p>Spieli plays nicely with Guided Access (Settings → Accessibility), so little hands stay inside the
-     app. Start it on the start screen and your child can switch between games. Start it inside a game
-     and they stay in that one. Either way, the settings hide until you end it.</p>
+  <section>
+    <h2>For grown-ups</h2>
+    <p>A small ⚙️ on the start screen opens the settings: sound, vibration, and a few gentle knobs per
+       game, so Spieli can grow with your child. More memory cards, more colors to sort, more or faster
+       bubbles, whenever they're ready.</p>
+    <p>Spieli will never adjust the difficulty by itself, and won't ask for your child's age to guess.
+       You know what works for them and what would frustrate them, so the grown-up decides.</p>
+    <p>Spieli plays nicely with Guided Access (Settings → Accessibility), so little hands stay inside the
+       app. Start it on the start screen and your child can switch between games. Start it inside a game
+       and they stay in that one. Either way, the settings hide until you end it.</p>
+  </section>
+
+  <section>
+    <h2>Questions parents ask</h2>
+    <dl>
+      <dt>Does Spieli have ads or in-app purchases?</dt>
+      <dd>No. It's free, with no ads, no in-app purchases, no subscriptions and no links out of the app.</dd>
+      <dt>Is it good for a 1 or 2 year old?</dt>
+      <dd>Yes, it was made for my 2-year-old. Everything is big and forgiving, and the settings make each
+          game easier or harder.</dd>
+      <dt>Why no scores, stars or levels?</dt>
+      <dd>Rewards, timers and streaks are made to keep children playing. Spieli is a quiet thing to do
+          for a while, then put away.</dd>
+      <dt>Does it work offline?</dt>
+      <dd>Yes. Spieli never uses the internet and collects no data at all.</dd>
+    </dl>
+  </section>
 
   <p class="soon">Coming to the App Store. Free.</p>
 
